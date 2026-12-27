@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Aftershock — Interactive Virtual Acoustic Drum Kit</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- Three.js r128 & OrbitControls -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- 3D WebGL Canvas Container -->
+  <div id="canvas-container"></div>
+
+  <!-- Minimal Top Header Bar -->
+  <header class="fixed top-0 left-0 right-0 z-20 p-3 sm:p-4 pointer-events-none flex items-center justify-between gap-2 flex-wrap">
+    <!-- Brand & Live Audio Visualizer -->
+    <div class="glass-panel rounded-2xl px-3.5 py-2 flex items-center gap-3 pointer-events-auto">
+      <div class="flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#ff6b2b] shadow-[0_0_12px_#ff6b2b]"></span>
+        <span class="font-extrabold tracking-tight text-sm sm:text-base text-white">AFTER<span class="text-[#ff6b2b]">SHOCK</span></span>
+      </div>
+      <div class="h-4 w-px bg-white/10"></div>
+      <span id="audio-status" aria-live="polite" class="max-w-[100px] truncate text-[10px] text-zinc-400">Loading samples…</span>
+      <div class="h-4 w-px bg-white/10"></div>
+      <canvas id="visualizer-canvas" width="110" height="28"></canvas>
+    </div>
+
+    <!-- Center/Right Controls Cluster -->
+    <div class="flex items-center gap-2 pointer-events-auto flex-wrap">
+      <div class="glass-panel rounded-2xl px-2 py-1.5 flex items-center gap-1.5">
+        <label for="background-mode" class="text-[10px] font-semibold text-zinc-400">BG</label>
+        <select id="background-mode" aria-label="Background mode" title="Choose a studio or audience background; audience flashlights move in the lights option">
+          <option value="studio">Studio</option>
+          <option value="audience">Audience</option>
+          <option value="audience-lights">Audience + lights</option>
+        </select>
+      </div>
+
+      <!-- Camera Presets -->
+      <div class="glass-panel rounded-2xl p-1 flex items-center gap-1">
+        <button data-cam="drummer" class="cam-btn active text-xs px-2.5 py-1.5 rounded-xl text-zinc-300 hover:text-white transition" aria-pressed="true">Drummer</button>
+        <button data-cam="front" class="cam-btn text-xs px-2.5 py-1.5 rounded-xl text-zinc-300 hover:text-white transition" aria-pressed="false">Front</button>
+        <button data-cam="overhead" class="cam-btn text-xs px-2.5 py-1.5 rounded-xl text-zinc-300 hover:text-white transition" aria-pressed="false">Overhead</button>
+      </div>
+
+      <div class="glass-panel rounded-2xl p-1.5 flex items-center gap-2">
+        <button id="record-toggle" type="button" class="record-toggle flex items-center gap-1.5 rounded-xl border border-white/15 px-2.5 py-1.5 text-xs font-semibold text-zinc-200 transition" aria-label="Start audio recording" aria-pressed="false" title="Record drum audio; click again to stop and listen">
+          <span id="record-indicator" class="record-indicator" aria-hidden="true"></span>
+          <span id="record-label">Record</span>
+          <span id="record-duration" class="font-mono-tech text-[10px]" hidden>00:00</span>
+        </button>
+        <button id="play-recording-toggle" type="button" class="play-recording-toggle flex items-center gap-1.5 rounded-xl border border-white/15 px-2.5 py-1.5 text-xs font-semibold text-zinc-200 transition" aria-label="Play recording" title="Play the last recording" hidden>
+          <span id="play-recording-label">Play</span>
+        </button>
+        <span id="play-recording-time" class="play-recording-time font-mono-tech text-[10px]" hidden>00:00 / 00:00</span>
+        <span id="record-status" class="hidden max-w-28 truncate text-[10px] text-zinc-300" role="status" aria-live="polite"></span>
+      </div>
+
+      <!-- Toggle Key Bar -->
+      <div class="glass-panel rounded-2xl px-2 py-1.5">
+        <button id="toggle-keys-btn" title="Toggle Key Map Bar" class="text-xs px-2 py-1 rounded-lg border border-white/15 text-zinc-300 hover:text-white hover:border-white/30 transition">
+          Keys
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Subtle Last Hit Indicator -->
+  <div id="hit-readout" class="fixed top-16 left-4 z-10 pointer-events-none opacity-0 transition-opacity duration-200">
+    <div class="glass-panel rounded-xl px-3 py-1.5 flex items-center gap-2">
+      <span id="hit-name" class="text-xs font-bold tracking-wider uppercase text-[#ff8c42]">SNARE</span>
+      <span id="hit-vel" class="font-mono-tech text-[11px] text-zinc-400">VEL 100%</span>
+    </div>
+  </div>
+
+  <!-- Toggleable Bottom Key Mapping Bar -->
+  <footer id="key-bar" class="fixed bottom-3 left-0 right-0 z-20 px-3 flex justify-center pointer-events-none transition-transform duration-300">
+    <div class="glass-panel rounded-2xl p-2 pointer-events-auto max-w-full overflow-x-auto no-scrollbar flex items-center gap-1.5 sm:gap-2">
+      <button data-drum="kick" class="key-badge flex flex-col items-center px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[64px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">SPACE</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">Kick</span>
+      </button>
+      <button data-drum="snare" class="key-badge flex flex-col items-center px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[60px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">F / J</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">Snare</span>
+      </button>
+      <button data-drum="hihatClosed" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[58px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">A</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">HH Cls</span>
+      </button>
+      <button data-drum="hihatOpen" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[58px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">S</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">HH Opn</span>
+      </button>
+      <button data-drum="highTom" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[58px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">Q</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">Hi Tom</span>
+      </button>
+      <button data-drum="midTom" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[60px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">W</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">Mid Tom</span>
+      </button>
+      <button data-drum="floorTom" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[60px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">E</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">Floor</span>
+      </button>
+      <button data-drum="crash" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[58px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">R</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">L Crash</span>
+      </button>
+      <button data-drum="crash3" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[58px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">G</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">L Crash 2</span>
+      </button>
+      <button data-drum="crash2" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[58px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">T</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">R Crash</span>
+      </button>
+      <button data-drum="crash4" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[58px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">Y</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">R Crash 2</span>
+      </button>
+      <button data-drum="ride" class="key-badge flex flex-col items-center px-2.5 py-1.5 rounded-xl bg-white/5 border border-white/10 min-w-[58px]">
+        <span class="font-mono-tech text-[10px] font-bold px-1.5 py-0.5 rounded bg-black/50 text-[#ff8c42]">U</span>
+        <span class="text-[11px] font-medium text-zinc-200 mt-1">Ride</span>
+      </button>
+    </div>
+  </footer>
+
+  <audio id="recording-player" preload="metadata" aria-label="Last drum recording"></audio>
+
+  <!-- Click-to-Start Audio Unlock Overlay -->
+  <div id="start-overlay" class="fixed inset-0 z-50 flex items-center justify-center bg-black/75 backdrop-blur-md p-4">
+    <div class="glass-panel rounded-3xl p-7 sm:p-9 max-w-md w-full text-center border border-[#ff6b2b]/30">
+      <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-[#ff6b2b] to-[#ff8c42] flex items-center justify-center shadow-[0_0_28px_rgba(255,107,43,0.55)]">
+        <img src="assets/images/drum-kit.svg" alt="" class="w-8 h-8" />
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">AFTER<span class="text-[#ff6b2b]">SHOCK</span> Studio</h1>
+      <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+        Play a responsive 3D acoustic kit with real recorded, velocity-layered stereo drums. Choose a camera view; click it again to unlock orbit controls. Tap drums or use your keyboard.
+      </p>
+      <p class="text-[11px] text-zinc-500 mt-4 leading-relaxed">
+        <a href="https://www.drumgizmo.org/" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline">Drum samples provided by DrumGizmo.org</a>.
+        MuldjordKit recordings by Lars Muldjord; stereo port assembled for
+        <a href="https://freepats.zenvoid.org/" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline">FreePats</a>
+        by Roberto. Licensed under
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline">CC BY 4.0</a>.
+        Audio is unmodified; the velocity and round-robin mapping is adapted for this sampler.
+        <a href="assets/audio/muldjordkit/README.txt" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline">Credits and source details</a>.
+        Audience photo from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline">Unsplash</a>, used under the <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline">Unsplash License</a>.
+      </p>
+      <button id="enter-studio-btn" disabled class="mt-6 w-full py-3.5 rounded-2xl font-bold text-sm tracking-wide uppercase bg-gradient-to-r from-[#ff6b2b] to-[#ff8c42] text-zinc-950 shadow-[0_0_24px_rgba(255,107,43,0.45)] hover:brightness-110 active:scale-[0.98] transition disabled:cursor-wait disabled:opacity-50">
+        Enter Studio &amp; Play
+      </button>
+    </div>
+  </div>
+
+  <div id="orientation-overlay" hidden class="fixed inset-0 z-[60] items-center justify-center bg-[#09090b] p-8 text-center" role="dialog" aria-modal="true" aria-labelledby="orientation-title" aria-describedby="orientation-message">
+    <div class="max-w-sm">
+      <svg class="mx-auto mb-6 h-24 w-24 text-[#ff8c42]" viewBox="0 0 96 96" fill="none" aria-hidden="true">
+        <g class="orientation-phone">
+          <rect x="34" y="12" width="28" height="52" rx="6" stroke="currentColor" stroke-width="4" />
+          <path d="M43 20h10M45 56h6" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+        </g>
+      </svg>
+      <h2 id="orientation-title" class="text-2xl font-extrabold text-white">Rotate your phone</h2>
+      <p id="orientation-message" class="mt-3 text-sm leading-relaxed text-zinc-300">
+        Turn your phone sideways to landscape. The drum studio will be ready when you do.
+      </p>
+    </div>
+  </div>
+
+  <script src="js/audio-engine.js"></script>
+  <script src="js/studio.js"></script>
+</body>
+</html>

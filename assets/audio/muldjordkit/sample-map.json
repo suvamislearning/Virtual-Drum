@@ -1,0 +1,1335 @@
+{
+  "format": "FLAC",
+  "sampleRate": 48000,
+  "instruments": {
+    "kick": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 8,
+        "samples": [
+          "samples/KdrumL/2-KdrumL.flac",
+          "samples/KdrumL/4-KdrumL.flac",
+          "samples/KdrumL/6-KdrumL.flac",
+          "samples/KdrumL/8-KdrumL.flac",
+          "samples/KdrumR/3-KdrumR.flac",
+          "samples/KdrumR/5-KdrumR.flac",
+          "samples/KdrumR/7-KdrumR.flac",
+          "samples/KdrumR/9-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 9,
+        "maxVelocity": 17,
+        "samples": [
+          "samples/KdrumL/4-KdrumL.flac",
+          "samples/KdrumL/6-KdrumL.flac",
+          "samples/KdrumL/8-KdrumL.flac",
+          "samples/KdrumL/10-KdrumL.flac",
+          "samples/KdrumR/5-KdrumR.flac",
+          "samples/KdrumR/7-KdrumR.flac",
+          "samples/KdrumR/9-KdrumR.flac",
+          "samples/KdrumR/11-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 18,
+        "maxVelocity": 26,
+        "samples": [
+          "samples/KdrumL/6-KdrumL.flac",
+          "samples/KdrumL/8-KdrumL.flac",
+          "samples/KdrumL/10-KdrumL.flac",
+          "samples/KdrumL/12-KdrumL.flac",
+          "samples/KdrumR/7-KdrumR.flac",
+          "samples/KdrumR/9-KdrumR.flac",
+          "samples/KdrumR/11-KdrumR.flac",
+          "samples/KdrumR/13-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 27,
+        "maxVelocity": 35,
+        "samples": [
+          "samples/KdrumL/8-KdrumL.flac",
+          "samples/KdrumL/10-KdrumL.flac",
+          "samples/KdrumL/12-KdrumL.flac",
+          "samples/KdrumL/13-KdrumL.flac",
+          "samples/KdrumR/9-KdrumR.flac",
+          "samples/KdrumR/11-KdrumR.flac",
+          "samples/KdrumR/13-KdrumR.flac",
+          "samples/KdrumR/15-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 36,
+        "maxVelocity": 44,
+        "samples": [
+          "samples/KdrumL/10-KdrumL.flac",
+          "samples/KdrumL/12-KdrumL.flac",
+          "samples/KdrumL/13-KdrumL.flac",
+          "samples/KdrumL/15-KdrumL.flac",
+          "samples/KdrumR/11-KdrumR.flac",
+          "samples/KdrumR/13-KdrumR.flac",
+          "samples/KdrumR/15-KdrumR.flac",
+          "samples/KdrumR/16-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 45,
+        "maxVelocity": 53,
+        "samples": [
+          "samples/KdrumL/12-KdrumL.flac",
+          "samples/KdrumL/13-KdrumL.flac",
+          "samples/KdrumL/15-KdrumL.flac",
+          "samples/KdrumL/16-KdrumL.flac",
+          "samples/KdrumR/13-KdrumR.flac",
+          "samples/KdrumR/15-KdrumR.flac",
+          "samples/KdrumR/16-KdrumR.flac",
+          "samples/KdrumR/17-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 54,
+        "maxVelocity": 62,
+        "samples": [
+          "samples/KdrumL/13-KdrumL.flac",
+          "samples/KdrumL/15-KdrumL.flac",
+          "samples/KdrumL/16-KdrumL.flac",
+          "samples/KdrumL/17-KdrumL.flac",
+          "samples/KdrumR/15-KdrumR.flac",
+          "samples/KdrumR/16-KdrumR.flac",
+          "samples/KdrumR/17-KdrumR.flac",
+          "samples/KdrumR/19-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 63,
+        "maxVelocity": 71,
+        "samples": [
+          "samples/KdrumL/15-KdrumL.flac",
+          "samples/KdrumL/16-KdrumL.flac",
+          "samples/KdrumL/17-KdrumL.flac",
+          "samples/KdrumL/19-KdrumL.flac",
+          "samples/KdrumR/16-KdrumR.flac",
+          "samples/KdrumR/17-KdrumR.flac",
+          "samples/KdrumR/19-KdrumR.flac",
+          "samples/KdrumR/20-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 72,
+        "maxVelocity": 80,
+        "samples": [
+          "samples/KdrumL/16-KdrumL.flac",
+          "samples/KdrumL/17-KdrumL.flac",
+          "samples/KdrumL/19-KdrumL.flac",
+          "samples/KdrumL/20-KdrumL.flac",
+          "samples/KdrumR/17-KdrumR.flac",
+          "samples/KdrumR/19-KdrumR.flac",
+          "samples/KdrumR/20-KdrumR.flac",
+          "samples/KdrumR/21-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 81,
+        "maxVelocity": 89,
+        "samples": [
+          "samples/KdrumL/17-KdrumL.flac",
+          "samples/KdrumL/19-KdrumL.flac",
+          "samples/KdrumL/20-KdrumL.flac",
+          "samples/KdrumL/21-KdrumL.flac",
+          "samples/KdrumR/19-KdrumR.flac",
+          "samples/KdrumR/20-KdrumR.flac",
+          "samples/KdrumR/21-KdrumR.flac",
+          "samples/KdrumR/23-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 90,
+        "maxVelocity": 98,
+        "samples": [
+          "samples/KdrumL/17-KdrumL.flac",
+          "samples/KdrumL/19-KdrumL.flac",
+          "samples/KdrumL/20-KdrumL.flac",
+          "samples/KdrumL/21-KdrumL.flac",
+          "samples/KdrumL/23-KdrumL.flac",
+          "samples/KdrumR/19-KdrumR.flac",
+          "samples/KdrumR/20-KdrumR.flac",
+          "samples/KdrumR/21-KdrumR.flac",
+          "samples/KdrumR/23-KdrumR.flac",
+          "samples/KdrumR/24-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 99,
+        "maxVelocity": 108,
+        "samples": [
+          "samples/KdrumL/19-KdrumL.flac",
+          "samples/KdrumL/20-KdrumL.flac",
+          "samples/KdrumL/21-KdrumL.flac",
+          "samples/KdrumL/23-KdrumL.flac",
+          "samples/KdrumL/24-KdrumL.flac",
+          "samples/KdrumR/20-KdrumR.flac",
+          "samples/KdrumR/21-KdrumR.flac",
+          "samples/KdrumR/23-KdrumR.flac",
+          "samples/KdrumR/24-KdrumR.flac",
+          "samples/KdrumR/25-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 109,
+        "maxVelocity": 122,
+        "samples": [
+          "samples/KdrumL/20-KdrumL.flac",
+          "samples/KdrumL/21-KdrumL.flac",
+          "samples/KdrumL/23-KdrumL.flac",
+          "samples/KdrumL/24-KdrumL.flac",
+          "samples/KdrumL/25-KdrumL.flac",
+          "samples/KdrumR/21-KdrumR.flac",
+          "samples/KdrumR/23-KdrumR.flac",
+          "samples/KdrumR/24-KdrumR.flac",
+          "samples/KdrumR/25-KdrumR.flac",
+          "samples/KdrumR/26-KdrumR.flac"
+        ]
+      },
+      {
+        "minVelocity": 123,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/KdrumL/21-KdrumL.flac",
+          "samples/KdrumL/23-KdrumL.flac",
+          "samples/KdrumL/24-KdrumL.flac",
+          "samples/KdrumL/25-KdrumL.flac",
+          "samples/KdrumR/23-KdrumR.flac",
+          "samples/KdrumR/24-KdrumR.flac",
+          "samples/KdrumR/25-KdrumR.flac",
+          "samples/KdrumR/26-KdrumR.flac"
+        ]
+      }
+    ],
+    "snare": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 8,
+        "samples": [
+          "samples/Snare1/5-Snare.flac",
+          "samples/Snare1/10-Snare.flac",
+          "samples/Snare1/15-Snare.flac",
+          "samples/Snare1/20-Snare.flac",
+          "samples/Snare2/5-Snare.flac",
+          "samples/Snare2/10-Snare.flac",
+          "samples/Snare2/15-Snare.flac",
+          "samples/Snare2/20-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 9,
+        "maxVelocity": 17,
+        "samples": [
+          "samples/Snare1/10-Snare.flac",
+          "samples/Snare1/15-Snare.flac",
+          "samples/Snare1/20-Snare.flac",
+          "samples/Snare1/25-Snare.flac",
+          "samples/Snare2/10-Snare.flac",
+          "samples/Snare2/15-Snare.flac",
+          "samples/Snare2/20-Snare.flac",
+          "samples/Snare2/25-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 18,
+        "maxVelocity": 26,
+        "samples": [
+          "samples/Snare1/15-Snare.flac",
+          "samples/Snare1/20-Snare.flac",
+          "samples/Snare1/25-Snare.flac",
+          "samples/Snare1/30-Snare.flac",
+          "samples/Snare2/15-Snare.flac",
+          "samples/Snare2/20-Snare.flac",
+          "samples/Snare2/25-Snare.flac",
+          "samples/Snare2/30-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 27,
+        "maxVelocity": 35,
+        "samples": [
+          "samples/Snare1/20-Snare.flac",
+          "samples/Snare1/25-Snare.flac",
+          "samples/Snare1/30-Snare.flac",
+          "samples/Snare1/33-Snare.flac",
+          "samples/Snare2/20-Snare.flac",
+          "samples/Snare2/25-Snare.flac",
+          "samples/Snare2/30-Snare.flac",
+          "samples/Snare2/33-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 36,
+        "maxVelocity": 44,
+        "samples": [
+          "samples/Snare1/25-Snare.flac",
+          "samples/Snare1/30-Snare.flac",
+          "samples/Snare1/33-Snare.flac",
+          "samples/Snare1/36-Snare.flac",
+          "samples/Snare2/25-Snare.flac",
+          "samples/Snare2/30-Snare.flac",
+          "samples/Snare2/33-Snare.flac",
+          "samples/Snare2/36-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 45,
+        "maxVelocity": 53,
+        "samples": [
+          "samples/Snare1/30-Snare.flac",
+          "samples/Snare1/33-Snare.flac",
+          "samples/Snare1/36-Snare.flac",
+          "samples/Snare1/39-Snare.flac",
+          "samples/Snare2/30-Snare.flac",
+          "samples/Snare2/33-Snare.flac",
+          "samples/Snare2/36-Snare.flac",
+          "samples/Snare2/39-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 54,
+        "maxVelocity": 62,
+        "samples": [
+          "samples/Snare1/33-Snare.flac",
+          "samples/Snare1/36-Snare.flac",
+          "samples/Snare1/39-Snare.flac",
+          "samples/Snare1/42-Snare.flac",
+          "samples/Snare2/33-Snare.flac",
+          "samples/Snare2/36-Snare.flac",
+          "samples/Snare2/39-Snare.flac",
+          "samples/Snare2/42-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 63,
+        "maxVelocity": 71,
+        "samples": [
+          "samples/Snare1/36-Snare.flac",
+          "samples/Snare1/39-Snare.flac",
+          "samples/Snare1/42-Snare.flac",
+          "samples/Snare1/45-Snare.flac",
+          "samples/Snare2/36-Snare.flac",
+          "samples/Snare2/39-Snare.flac",
+          "samples/Snare2/42-Snare.flac",
+          "samples/Snare2/45-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 72,
+        "maxVelocity": 80,
+        "samples": [
+          "samples/Snare1/39-Snare.flac",
+          "samples/Snare1/42-Snare.flac",
+          "samples/Snare1/45-Snare.flac",
+          "samples/Snare1/48-Snare.flac",
+          "samples/Snare2/39-Snare.flac",
+          "samples/Snare2/42-Snare.flac",
+          "samples/Snare2/45-Snare.flac",
+          "samples/Snare2/48-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 81,
+        "maxVelocity": 89,
+        "samples": [
+          "samples/Snare1/42-Snare.flac",
+          "samples/Snare1/45-Snare.flac",
+          "samples/Snare1/48-Snare.flac",
+          "samples/Snare1/51-Snare.flac",
+          "samples/Snare2/42-Snare.flac",
+          "samples/Snare2/45-Snare.flac",
+          "samples/Snare2/48-Snare.flac",
+          "samples/Snare2/51-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 90,
+        "maxVelocity": 98,
+        "samples": [
+          "samples/Snare1/42-Snare.flac",
+          "samples/Snare1/45-Snare.flac",
+          "samples/Snare1/48-Snare.flac",
+          "samples/Snare1/51-Snare.flac",
+          "samples/Snare1/53-Snare.flac",
+          "samples/Snare2/42-Snare.flac",
+          "samples/Snare2/45-Snare.flac",
+          "samples/Snare2/48-Snare.flac",
+          "samples/Snare2/51-Snare.flac",
+          "samples/Snare2/53-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 99,
+        "maxVelocity": 108,
+        "samples": [
+          "samples/Snare1/45-Snare.flac",
+          "samples/Snare1/48-Snare.flac",
+          "samples/Snare1/51-Snare.flac",
+          "samples/Snare1/53-Snare.flac",
+          "samples/Snare1/55-Snare.flac",
+          "samples/Snare2/45-Snare.flac",
+          "samples/Snare2/48-Snare.flac",
+          "samples/Snare2/51-Snare.flac",
+          "samples/Snare2/53-Snare.flac",
+          "samples/Snare2/55-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 109,
+        "maxVelocity": 121,
+        "samples": [
+          "samples/Snare1/48-Snare.flac",
+          "samples/Snare1/51-Snare.flac",
+          "samples/Snare1/53-Snare.flac",
+          "samples/Snare1/55-Snare.flac",
+          "samples/Snare1/56-Snare.flac",
+          "samples/Snare2/48-Snare.flac",
+          "samples/Snare2/51-Snare.flac",
+          "samples/Snare2/53-Snare.flac",
+          "samples/Snare2/55-Snare.flac",
+          "samples/Snare2/56-Snare.flac"
+        ]
+      },
+      {
+        "minVelocity": 122,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/Snare1/51-Snare.flac",
+          "samples/Snare1/53-Snare.flac",
+          "samples/Snare1/55-Snare.flac",
+          "samples/Snare1/56-Snare.flac",
+          "samples/Snare2/51-Snare.flac",
+          "samples/Snare2/53-Snare.flac",
+          "samples/Snare2/55-Snare.flac",
+          "samples/Snare2/56-Snare.flac"
+        ]
+      }
+    ],
+    "hihatClosed": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 8,
+        "samples": [
+          "samples/HihatClosed/1-HihatClosed.flac",
+          "samples/HihatClosed/3-HihatClosed.flac",
+          "samples/HihatClosed/5-HihatClosed.flac",
+          "samples/HihatClosed/8-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 9,
+        "maxVelocity": 17,
+        "samples": [
+          "samples/HihatClosed/3-HihatClosed.flac",
+          "samples/HihatClosed/5-HihatClosed.flac",
+          "samples/HihatClosed/8-HihatClosed.flac",
+          "samples/HihatClosed/10-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 18,
+        "maxVelocity": 26,
+        "samples": [
+          "samples/HihatClosed/5-HihatClosed.flac",
+          "samples/HihatClosed/8-HihatClosed.flac",
+          "samples/HihatClosed/10-HihatClosed.flac",
+          "samples/HihatClosed/12-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 27,
+        "maxVelocity": 35,
+        "samples": [
+          "samples/HihatClosed/8-HihatClosed.flac",
+          "samples/HihatClosed/10-HihatClosed.flac",
+          "samples/HihatClosed/12-HihatClosed.flac",
+          "samples/HihatClosed/14-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 36,
+        "maxVelocity": 44,
+        "samples": [
+          "samples/HihatClosed/10-HihatClosed.flac",
+          "samples/HihatClosed/12-HihatClosed.flac",
+          "samples/HihatClosed/14-HihatClosed.flac",
+          "samples/HihatClosed/16-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 45,
+        "maxVelocity": 53,
+        "samples": [
+          "samples/HihatClosed/12-HihatClosed.flac",
+          "samples/HihatClosed/14-HihatClosed.flac",
+          "samples/HihatClosed/16-HihatClosed.flac",
+          "samples/HihatClosed/18-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 54,
+        "maxVelocity": 62,
+        "samples": [
+          "samples/HihatClosed/14-HihatClosed.flac",
+          "samples/HihatClosed/16-HihatClosed.flac",
+          "samples/HihatClosed/18-HihatClosed.flac",
+          "samples/HihatClosed/20-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 63,
+        "maxVelocity": 71,
+        "samples": [
+          "samples/HihatClosed/16-HihatClosed.flac",
+          "samples/HihatClosed/18-HihatClosed.flac",
+          "samples/HihatClosed/20-HihatClosed.flac",
+          "samples/HihatClosed/22-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 72,
+        "maxVelocity": 80,
+        "samples": [
+          "samples/HihatClosed/18-HihatClosed.flac",
+          "samples/HihatClosed/20-HihatClosed.flac",
+          "samples/HihatClosed/22-HihatClosed.flac",
+          "samples/HihatClosed/24-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 81,
+        "maxVelocity": 89,
+        "samples": [
+          "samples/HihatClosed/20-HihatClosed.flac",
+          "samples/HihatClosed/22-HihatClosed.flac",
+          "samples/HihatClosed/24-HihatClosed.flac",
+          "samples/HihatClosed/26-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 90,
+        "maxVelocity": 98,
+        "samples": [
+          "samples/HihatClosed/20-HihatClosed.flac",
+          "samples/HihatClosed/22-HihatClosed.flac",
+          "samples/HihatClosed/24-HihatClosed.flac",
+          "samples/HihatClosed/26-HihatClosed.flac",
+          "samples/HihatClosed/27-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 99,
+        "maxVelocity": 108,
+        "samples": [
+          "samples/HihatClosed/22-HihatClosed.flac",
+          "samples/HihatClosed/24-HihatClosed.flac",
+          "samples/HihatClosed/26-HihatClosed.flac",
+          "samples/HihatClosed/27-HihatClosed.flac",
+          "samples/HihatClosed/28-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 109,
+        "maxVelocity": 121,
+        "samples": [
+          "samples/HihatClosed/24-HihatClosed.flac",
+          "samples/HihatClosed/26-HihatClosed.flac",
+          "samples/HihatClosed/27-HihatClosed.flac",
+          "samples/HihatClosed/28-HihatClosed.flac",
+          "samples/HihatClosed/29-HihatClosed.flac"
+        ]
+      },
+      {
+        "minVelocity": 122,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/HihatClosed/26-HihatClosed.flac",
+          "samples/HihatClosed/27-HihatClosed.flac",
+          "samples/HihatClosed/28-HihatClosed.flac",
+          "samples/HihatClosed/29-HihatClosed.flac"
+        ]
+      }
+    ],
+    "hihatOpen": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 8,
+        "samples": [
+          "samples/HihatOpen/2-HihatOpen.flac",
+          "samples/HihatOpen/4-HihatOpen.flac",
+          "samples/HihatOpen/6-HihatOpen.flac",
+          "samples/HihatOpen/8-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 9,
+        "maxVelocity": 17,
+        "samples": [
+          "samples/HihatOpen/4-HihatOpen.flac",
+          "samples/HihatOpen/6-HihatOpen.flac",
+          "samples/HihatOpen/8-HihatOpen.flac",
+          "samples/HihatOpen/10-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 18,
+        "maxVelocity": 26,
+        "samples": [
+          "samples/HihatOpen/6-HihatOpen.flac",
+          "samples/HihatOpen/8-HihatOpen.flac",
+          "samples/HihatOpen/10-HihatOpen.flac",
+          "samples/HihatOpen/12-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 27,
+        "maxVelocity": 35,
+        "samples": [
+          "samples/HihatOpen/8-HihatOpen.flac",
+          "samples/HihatOpen/10-HihatOpen.flac",
+          "samples/HihatOpen/12-HihatOpen.flac",
+          "samples/HihatOpen/14-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 36,
+        "maxVelocity": 44,
+        "samples": [
+          "samples/HihatOpen/10-HihatOpen.flac",
+          "samples/HihatOpen/12-HihatOpen.flac",
+          "samples/HihatOpen/14-HihatOpen.flac",
+          "samples/HihatOpen/16-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 45,
+        "maxVelocity": 53,
+        "samples": [
+          "samples/HihatOpen/12-HihatOpen.flac",
+          "samples/HihatOpen/14-HihatOpen.flac",
+          "samples/HihatOpen/16-HihatOpen.flac",
+          "samples/HihatOpen/18-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 54,
+        "maxVelocity": 62,
+        "samples": [
+          "samples/HihatOpen/14-HihatOpen.flac",
+          "samples/HihatOpen/16-HihatOpen.flac",
+          "samples/HihatOpen/18-HihatOpen.flac",
+          "samples/HihatOpen/20-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 63,
+        "maxVelocity": 71,
+        "samples": [
+          "samples/HihatOpen/16-HihatOpen.flac",
+          "samples/HihatOpen/18-HihatOpen.flac",
+          "samples/HihatOpen/20-HihatOpen.flac",
+          "samples/HihatOpen/22-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 72,
+        "maxVelocity": 80,
+        "samples": [
+          "samples/HihatOpen/18-HihatOpen.flac",
+          "samples/HihatOpen/20-HihatOpen.flac",
+          "samples/HihatOpen/22-HihatOpen.flac",
+          "samples/HihatOpen/24-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 81,
+        "maxVelocity": 89,
+        "samples": [
+          "samples/HihatOpen/20-HihatOpen.flac",
+          "samples/HihatOpen/22-HihatOpen.flac",
+          "samples/HihatOpen/24-HihatOpen.flac",
+          "samples/HihatOpen/26-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 90,
+        "maxVelocity": 98,
+        "samples": [
+          "samples/HihatOpen/20-HihatOpen.flac",
+          "samples/HihatOpen/22-HihatOpen.flac",
+          "samples/HihatOpen/24-HihatOpen.flac",
+          "samples/HihatOpen/26-HihatOpen.flac",
+          "samples/HihatOpen/28-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 99,
+        "maxVelocity": 108,
+        "samples": [
+          "samples/HihatOpen/22-HihatOpen.flac",
+          "samples/HihatOpen/24-HihatOpen.flac",
+          "samples/HihatOpen/26-HihatOpen.flac",
+          "samples/HihatOpen/28-HihatOpen.flac",
+          "samples/HihatOpen/29-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 109,
+        "maxVelocity": 121,
+        "samples": [
+          "samples/HihatOpen/24-HihatOpen.flac",
+          "samples/HihatOpen/26-HihatOpen.flac",
+          "samples/HihatOpen/28-HihatOpen.flac",
+          "samples/HihatOpen/29-HihatOpen.flac",
+          "samples/HihatOpen/30-HihatOpen.flac"
+        ]
+      },
+      {
+        "minVelocity": 122,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/HihatOpen/26-HihatOpen.flac",
+          "samples/HihatOpen/28-HihatOpen.flac",
+          "samples/HihatOpen/29-HihatOpen.flac",
+          "samples/HihatOpen/30-HihatOpen.flac"
+        ]
+      }
+    ],
+    "highTom": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 13,
+        "samples": [
+          "samples/Tom1/1-Tom1.flac",
+          "samples/Tom1/2-Tom1.flac",
+          "samples/Tom1/3-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 14,
+        "maxVelocity": 27,
+        "samples": [
+          "samples/Tom1/2-Tom1.flac",
+          "samples/Tom1/3-Tom1.flac",
+          "samples/Tom1/4-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 28,
+        "maxVelocity": 41,
+        "samples": [
+          "samples/Tom1/3-Tom1.flac",
+          "samples/Tom1/4-Tom1.flac",
+          "samples/Tom1/5-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 42,
+        "maxVelocity": 55,
+        "samples": [
+          "samples/Tom1/4-Tom1.flac",
+          "samples/Tom1/5-Tom1.flac",
+          "samples/Tom1/6-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 56,
+        "maxVelocity": 69,
+        "samples": [
+          "samples/Tom1/5-Tom1.flac",
+          "samples/Tom1/6-Tom1.flac",
+          "samples/Tom1/7-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 70,
+        "maxVelocity": 84,
+        "samples": [
+          "samples/Tom1/6-Tom1.flac",
+          "samples/Tom1/7-Tom1.flac",
+          "samples/Tom1/8-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 85,
+        "maxVelocity": 97,
+        "samples": [
+          "samples/Tom1/7-Tom1.flac",
+          "samples/Tom1/8-Tom1.flac",
+          "samples/Tom1/9-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 98,
+        "maxVelocity": 111,
+        "samples": [
+          "samples/Tom1/8-Tom1.flac",
+          "samples/Tom1/9-Tom1.flac",
+          "samples/Tom1/10-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 112,
+        "maxVelocity": 122,
+        "samples": [
+          "samples/Tom1/8-Tom1.flac",
+          "samples/Tom1/9-Tom1.flac",
+          "samples/Tom1/10-Tom1.flac",
+          "samples/Tom1/11-Tom1.flac"
+        ]
+      },
+      {
+        "minVelocity": 123,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/Tom1/9-Tom1.flac",
+          "samples/Tom1/10-Tom1.flac",
+          "samples/Tom1/11-Tom1.flac"
+        ]
+      }
+    ],
+    "midTom": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 11,
+        "samples": [
+          "samples/Tom2/1-Tom2.flac",
+          "samples/Tom2/2-Tom2.flac",
+          "samples/Tom2/3-Tom2.flac",
+          "samples/Tom2/4-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 12,
+        "maxVelocity": 23,
+        "samples": [
+          "samples/Tom2/2-Tom2.flac",
+          "samples/Tom2/3-Tom2.flac",
+          "samples/Tom2/4-Tom2.flac",
+          "samples/Tom2/5-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 24,
+        "maxVelocity": 35,
+        "samples": [
+          "samples/Tom2/3-Tom2.flac",
+          "samples/Tom2/4-Tom2.flac",
+          "samples/Tom2/5-Tom2.flac",
+          "samples/Tom2/6-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 36,
+        "maxVelocity": 48,
+        "samples": [
+          "samples/Tom2/4-Tom2.flac",
+          "samples/Tom2/5-Tom2.flac",
+          "samples/Tom2/6-Tom2.flac",
+          "samples/Tom2/7-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 49,
+        "maxVelocity": 61,
+        "samples": [
+          "samples/Tom2/5-Tom2.flac",
+          "samples/Tom2/6-Tom2.flac",
+          "samples/Tom2/7-Tom2.flac",
+          "samples/Tom2/8-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 62,
+        "maxVelocity": 74,
+        "samples": [
+          "samples/Tom2/6-Tom2.flac",
+          "samples/Tom2/7-Tom2.flac",
+          "samples/Tom2/8-Tom2.flac",
+          "samples/Tom2/9-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 75,
+        "maxVelocity": 87,
+        "samples": [
+          "samples/Tom2/7-Tom2.flac",
+          "samples/Tom2/8-Tom2.flac",
+          "samples/Tom2/9-Tom2.flac",
+          "samples/Tom2/10-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 88,
+        "maxVelocity": 100,
+        "samples": [
+          "samples/Tom2/8-Tom2.flac",
+          "samples/Tom2/9-Tom2.flac",
+          "samples/Tom2/10-Tom2.flac",
+          "samples/Tom2/11-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 101,
+        "maxVelocity": 113,
+        "samples": [
+          "samples/Tom2/9-Tom2.flac",
+          "samples/Tom2/10-Tom2.flac",
+          "samples/Tom2/11-Tom2.flac",
+          "samples/Tom2/12-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 114,
+        "maxVelocity": 121,
+        "samples": [
+          "samples/Tom2/9-Tom2.flac",
+          "samples/Tom2/10-Tom2.flac",
+          "samples/Tom2/11-Tom2.flac",
+          "samples/Tom2/12-Tom2.flac",
+          "samples/Tom2/13-Tom2.flac"
+        ]
+      },
+      {
+        "minVelocity": 122,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/Tom2/10-Tom2.flac",
+          "samples/Tom2/11-Tom2.flac",
+          "samples/Tom2/12-Tom2.flac",
+          "samples/Tom2/13-Tom2.flac"
+        ]
+      }
+    ],
+    "floorTom": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 8,
+        "samples": [
+          "samples/Tom4/1-Tom4.flac",
+          "samples/Tom4/2-Tom4.flac",
+          "samples/Tom4/4-Tom4.flac",
+          "samples/Tom4/6-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 9,
+        "maxVelocity": 17,
+        "samples": [
+          "samples/Tom4/2-Tom4.flac",
+          "samples/Tom4/4-Tom4.flac",
+          "samples/Tom4/6-Tom4.flac",
+          "samples/Tom4/8-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 18,
+        "maxVelocity": 26,
+        "samples": [
+          "samples/Tom4/4-Tom4.flac",
+          "samples/Tom4/6-Tom4.flac",
+          "samples/Tom4/8-Tom4.flac",
+          "samples/Tom4/10-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 27,
+        "maxVelocity": 35,
+        "samples": [
+          "samples/Tom4/6-Tom4.flac",
+          "samples/Tom4/8-Tom4.flac",
+          "samples/Tom4/10-Tom4.flac",
+          "samples/Tom4/11-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 36,
+        "maxVelocity": 44,
+        "samples": [
+          "samples/Tom4/8-Tom4.flac",
+          "samples/Tom4/10-Tom4.flac",
+          "samples/Tom4/11-Tom4.flac",
+          "samples/Tom4/12-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 45,
+        "maxVelocity": 53,
+        "samples": [
+          "samples/Tom4/10-Tom4.flac",
+          "samples/Tom4/11-Tom4.flac",
+          "samples/Tom4/12-Tom4.flac",
+          "samples/Tom4/13-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 54,
+        "maxVelocity": 62,
+        "samples": [
+          "samples/Tom4/11-Tom4.flac",
+          "samples/Tom4/12-Tom4.flac",
+          "samples/Tom4/13-Tom4.flac",
+          "samples/Tom4/14-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 63,
+        "maxVelocity": 71,
+        "samples": [
+          "samples/Tom4/12-Tom4.flac",
+          "samples/Tom4/13-Tom4.flac",
+          "samples/Tom4/14-Tom4.flac",
+          "samples/Tom4/15-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 72,
+        "maxVelocity": 80,
+        "samples": [
+          "samples/Tom4/13-Tom4.flac",
+          "samples/Tom4/14-Tom4.flac",
+          "samples/Tom4/15-Tom4.flac",
+          "samples/Tom4/16-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 81,
+        "maxVelocity": 89,
+        "samples": [
+          "samples/Tom4/14-Tom4.flac",
+          "samples/Tom4/15-Tom4.flac",
+          "samples/Tom4/16-Tom4.flac",
+          "samples/Tom4/17-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 90,
+        "maxVelocity": 98,
+        "samples": [
+          "samples/Tom4/14-Tom4.flac",
+          "samples/Tom4/15-Tom4.flac",
+          "samples/Tom4/16-Tom4.flac",
+          "samples/Tom4/17-Tom4.flac",
+          "samples/Tom4/18-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 99,
+        "maxVelocity": 108,
+        "samples": [
+          "samples/Tom4/15-Tom4.flac",
+          "samples/Tom4/16-Tom4.flac",
+          "samples/Tom4/17-Tom4.flac",
+          "samples/Tom4/18-Tom4.flac",
+          "samples/Tom4/19-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 109,
+        "maxVelocity": 122,
+        "samples": [
+          "samples/Tom4/16-Tom4.flac",
+          "samples/Tom4/17-Tom4.flac",
+          "samples/Tom4/18-Tom4.flac",
+          "samples/Tom4/19-Tom4.flac",
+          "samples/Tom4/20-Tom4.flac"
+        ]
+      },
+      {
+        "minVelocity": 123,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/Tom4/17-Tom4.flac",
+          "samples/Tom4/18-Tom4.flac",
+          "samples/Tom4/19-Tom4.flac",
+          "samples/Tom4/20-Tom4.flac"
+        ]
+      }
+    ],
+    "crashLeft": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 15,
+        "samples": [
+          "samples/CrashL/1-CrashL.flac",
+          "samples/CrashL/2-CrashL.flac",
+          "samples/CrashL/3-CrashL.flac"
+        ]
+      },
+      {
+        "minVelocity": 16,
+        "maxVelocity": 30,
+        "samples": [
+          "samples/CrashL/2-CrashL.flac",
+          "samples/CrashL/3-CrashL.flac",
+          "samples/CrashL/4-CrashL.flac"
+        ]
+      },
+      {
+        "minVelocity": 31,
+        "maxVelocity": 47,
+        "samples": [
+          "samples/CrashL/3-CrashL.flac",
+          "samples/CrashL/4-CrashL.flac",
+          "samples/CrashL/5-CrashL.flac"
+        ]
+      },
+      {
+        "minVelocity": 48,
+        "maxVelocity": 65,
+        "samples": [
+          "samples/CrashL/4-CrashL.flac",
+          "samples/CrashL/5-CrashL.flac",
+          "samples/CrashL/6-CrashL.flac"
+        ]
+      },
+      {
+        "minVelocity": 66,
+        "maxVelocity": 89,
+        "samples": [
+          "samples/CrashL/5-CrashL.flac",
+          "samples/CrashL/6-CrashL.flac",
+          "samples/CrashL/7-CrashL.flac"
+        ]
+      },
+      {
+        "minVelocity": 90,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/CrashL/7-CrashL.flac",
+          "samples/CrashL/8-CrashL.flac",
+          "samples/CrashL/9-CrashL.flac"
+        ]
+      }
+    ],
+    "crashRight": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 11,
+        "samples": [
+          "samples/CrashR/1-CrashR.flac",
+          "samples/CrashR/2-CrashR.flac",
+          "samples/CrashR/3-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 12,
+        "maxVelocity": 23,
+        "samples": [
+          "samples/CrashR/2-CrashR.flac",
+          "samples/CrashR/3-CrashR.flac",
+          "samples/CrashR/4-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 24,
+        "maxVelocity": 35,
+        "samples": [
+          "samples/CrashR/3-CrashR.flac",
+          "samples/CrashR/4-CrashR.flac",
+          "samples/CrashR/5-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 36,
+        "maxVelocity": 47,
+        "samples": [
+          "samples/CrashR/4-CrashR.flac",
+          "samples/CrashR/5-CrashR.flac",
+          "samples/CrashR/6-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 48,
+        "maxVelocity": 59,
+        "samples": [
+          "samples/CrashR/5-CrashR.flac",
+          "samples/CrashR/6-CrashR.flac",
+          "samples/CrashR/7-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 60,
+        "maxVelocity": 71,
+        "samples": [
+          "samples/CrashR/6-CrashR.flac",
+          "samples/CrashR/7-CrashR.flac",
+          "samples/CrashR/8-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 72,
+        "maxVelocity": 83,
+        "samples": [
+          "samples/CrashR/7-CrashR.flac",
+          "samples/CrashR/8-CrashR.flac",
+          "samples/CrashR/9-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 84,
+        "maxVelocity": 95,
+        "samples": [
+          "samples/CrashR/8-CrashR.flac",
+          "samples/CrashR/9-CrashR.flac",
+          "samples/CrashR/10-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 96,
+        "maxVelocity": 109,
+        "samples": [
+          "samples/CrashR/9-CrashR.flac",
+          "samples/CrashR/10-CrashR.flac",
+          "samples/CrashR/11-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 110,
+        "maxVelocity": 122,
+        "samples": [
+          "samples/CrashR/9-CrashR.flac",
+          "samples/CrashR/10-CrashR.flac",
+          "samples/CrashR/11-CrashR.flac",
+          "samples/CrashR/12-CrashR.flac"
+        ]
+      },
+      {
+        "minVelocity": 123,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/CrashR/10-CrashR.flac",
+          "samples/CrashR/11-CrashR.flac",
+          "samples/CrashR/12-CrashR.flac"
+        ]
+      }
+    ],
+    "ride": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 15,
+        "samples": [
+          "samples/RideR/1-RideR.flac",
+          "samples/RideR/2-RideR.flac",
+          "samples/RideR/3-RideR.flac"
+        ]
+      },
+      {
+        "minVelocity": 16,
+        "maxVelocity": 31,
+        "samples": [
+          "samples/RideR/2-RideR.flac",
+          "samples/RideR/3-RideR.flac",
+          "samples/RideR/4-RideR.flac"
+        ]
+      },
+      {
+        "minVelocity": 32,
+        "maxVelocity": 47,
+        "samples": [
+          "samples/RideR/3-RideR.flac",
+          "samples/RideR/4-RideR.flac",
+          "samples/RideR/5-RideR.flac"
+        ]
+      },
+      {
+        "minVelocity": 48,
+        "maxVelocity": 63,
+        "samples": [
+          "samples/RideR/4-RideR.flac",
+          "samples/RideR/5-RideR.flac",
+          "samples/RideR/6-RideR.flac"
+        ]
+      },
+      {
+        "minVelocity": 64,
+        "maxVelocity": 79,
+        "samples": [
+          "samples/RideR/5-RideR.flac",
+          "samples/RideR/6-RideR.flac",
+          "samples/RideR/7-RideR.flac"
+        ]
+      },
+      {
+        "minVelocity": 80,
+        "maxVelocity": 95,
+        "samples": [
+          "samples/RideR/6-RideR.flac",
+          "samples/RideR/7-RideR.flac",
+          "samples/RideR/8-RideR.flac"
+        ]
+      },
+      {
+        "minVelocity": 96,
+        "maxVelocity": 122,
+        "samples": [
+          "samples/RideR/7-RideR.flac",
+          "samples/RideR/8-RideR.flac",
+          "samples/RideR/9-RideR.flac",
+          "samples/RideR/10-RideR.flac"
+        ]
+      },
+      {
+        "minVelocity": 123,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/RideR/8-RideR.flac",
+          "samples/RideR/9-RideR.flac",
+          "samples/RideR/10-RideR.flac"
+        ]
+      }
+    ],
+    "rideBell": [
+      {
+        "minVelocity": 0,
+        "maxVelocity": 20,
+        "samples": [
+          "samples/RideRBell/1-RideRBell.flac",
+          "samples/RideRBell/2-RideRBell.flac",
+          "samples/RideRBell/3-RideRBell.flac"
+        ]
+      },
+      {
+        "minVelocity": 21,
+        "maxVelocity": 41,
+        "samples": [
+          "samples/RideRBell/2-RideRBell.flac",
+          "samples/RideRBell/3-RideRBell.flac",
+          "samples/RideRBell/4-RideRBell.flac"
+        ]
+      },
+      {
+        "minVelocity": 42,
+        "maxVelocity": 64,
+        "samples": [
+          "samples/RideRBell/3-RideRBell.flac",
+          "samples/RideRBell/4-RideRBell.flac",
+          "samples/RideRBell/5-RideRBell.flac"
+        ]
+      },
+      {
+        "minVelocity": 65,
+        "maxVelocity": 93,
+        "samples": [
+          "samples/RideRBell/4-RideRBell.flac",
+          "samples/RideRBell/5-RideRBell.flac",
+          "samples/RideRBell/6-RideRBell.flac"
+        ]
+      },
+      {
+        "minVelocity": 94,
+        "maxVelocity": 127,
+        "samples": [
+          "samples/RideRBell/6-RideRBell.flac",
+          "samples/RideRBell/7-RideRBell.flac",
+          "samples/RideRBell/8-RideRBell.flac"
+        ]
+      }
+    ]
+  }
+}
